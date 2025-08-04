@@ -1,0 +1,66 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  </head>
+  <body>
+    <!--this is a container-->
+    <div class="container-fluid">
+        <!--headline no 1-->
+        <div class="row p-2" style="background-color: brown; color: white;">
+        <div class="col-sm-1"></div>
+        <div class="col-sm-2 my-auto text-end">
+        <p class="my-auto"><i class="fa-solid fa-phone fa-bounce"></i>‪+919044687030‬</p>
+        </div>
+        <div class="col-sm-2 my-auto">
+        <p class="my-auto"><i class="fa-solid fa-envelope-circle-check fa-beat"></i>nouegyanhelp@gmail.com</p>
+        </div>
+        <div class="col-sm-2"></div>
+        <div class="col-sm-5 my-auto">
+<p id="dt" class="my-auto"></p>
+
+        </div>
+        
+        <div class="col-sm-1"></div>
+
+    </div>
+</div>    
+<script>
+    var a=Date();
+    document.getElementById('dt').innerHTML=a;
+</script>
+<div class="row">
+  <div class="col-sm-12" style="background-color: brown;  color: white;" ></div>
+  <p class="text-center my-auto p-2">For Admission and Examination related query, Kindly call on University helpline Numbers 9341508580,9341508577,0612-2201013 & 0612-2206916
+   
+  </p>
+  </div>
+</div>
+
+  <div>
+    <!--header-->
+    <div class="col-sm-1"></div>
+    <div class="col-sm-2">
+      
+      <img src="{% statics 'New folder/download.jpg' %}">
+      <!--logo-->
+    </div>
+    <div class="col-sm-3">
+      <!--Apni Brand Ka Nmae-->
+    </div>
+    <div class="col-sm-2"></div>
+    <div class="col-sm-3"></div>
+    <!--icon-->
+    <div class="col-sm-1"></div>
+  
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+  </body>
+</html>
